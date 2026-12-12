@@ -1,0 +1,1 @@
+document.querySelectorAll('.gallery a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const d=document.createElement('div');d.className='lb';d.innerHTML='<img alt="Plov" src="'+a.href+'">';d.onclick=()=>d.remove();document.body.appendChild(d);const k=ev=>{if(ev.key==='Escape'){d.remove();removeEventListener('keydown',k)}};addEventListener('keydown',k)}));
